@@ -5,7 +5,7 @@ The operator adjusts settings using an optical encoder, and can see the settings
 
 Settings that can be adjusted are:
 * Delay between waves (s)
-* Wave speed (1-100%)
+* Wave speed (percent)
 * Range of paddle travel (degrees)
 
 The user switches between setting adjustments using a short click of the encoder (< .5 seconds).
