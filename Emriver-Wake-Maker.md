@@ -8,12 +8,12 @@ Settings that can be adjusted are:
 * Wave speed (percent)
 * Range of paddle travel (degrees)
 
-The user switches between setting adjustments using a short click of the encoder (< .5 seconds).
-The user starts/stop the paddle action with a medium click of the encoder (> .5 seconds & < 2.5 seconds).
-The user switches between default mode and tsunami mode with a long click of the encoder (> 2.5 seconds).
-When in tsunami mode, the user sends a tsunami with a short click of the encoder (< .5 seconds).
+The user switches between menu screens by rotating the encoder knob.
+The user starts/stops the wave action by pressing the encoder button on the HOME screen.
+The user toggles edit mode on the applicable screens by pressing the encoder button.
+The user sends a tsunami wave by pressing the encoder button on the tsunami mode screen.
 
-Upon being connected to the power supply, the user gets brief instructions, and the paddle runs a homing routine to make sure everything is working.
+Upon being connected to the power supply the paddle runs a homing routine to make sure everything is working.
 If the paddle cannot reach the home position, the display outputs error code 0.
 If error code 0 is displayed the user should check for any physical obstructions that would prevent the paddle from moving.
 If there are none, check for any damage to the hall effect sensors or the sensor wiring.
@@ -29,6 +29,7 @@ The data displays start at 0 when entering the HOME screen. It updates after the
 Delay between waves is measured in seconds. It is how long the paddle will remain in the drawn back position before sending the next wave.
 
 Power of wave is a percent value. Ranges from 1 to 100%. 1 being the slowest possible wave. 100 being the fastest possible wave (excluding tsunami mode).
+The power of the wave in tsunami mode is stronger than any possible setting in the standard operation mode.
 
 Range of paddle travel is degrees of the full paddle range of motion. This is measured with respect to the rotating shaft that the paddle is connected to.
 
